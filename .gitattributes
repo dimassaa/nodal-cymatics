@@ -1,0 +1,5 @@
+# Keep text files LF-only so the single-file app behaves the same on every OS.
+* text=auto eol=lf
+
+# Generated screenshots are binary; never try to diff or normalise them.
+*.png binary

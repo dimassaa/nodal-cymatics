@@ -1,0 +1,18 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Node (the project has no runtime dependencies; keep local installs out)
+node_modules/
+npm-debug.log*
+
+# Local scratch files and exports
+*.log
+*.local
